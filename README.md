@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Helix-styx/Leetcode/tree/master/0078-subsets) |
 | [0260-single-number-iii](https://github.com/Helix-styx/Leetcode/tree/master/0260-single-number-iii) |
+| [0401-binary-watch](https://github.com/Helix-styx/Leetcode/tree/master/0401-binary-watch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Helix-styx/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1386-cinema-seat-allocation](https://github.com/Helix-styx/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Helix-styx/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -508,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Helix-styx/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Helix-styx/Leetcode/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/Helix-styx/Leetcode/tree/master/0257-binary-tree-paths) |
+| [0401-binary-watch](https://github.com/Helix-styx/Leetcode/tree/master/0401-binary-watch) |
 ## Algorithm X
 |  |
 | ------- |
