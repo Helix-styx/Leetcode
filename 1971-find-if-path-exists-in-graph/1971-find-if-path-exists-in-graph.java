@@ -9,8 +9,8 @@ class Solution {
             int c= q.poll();
             for(int i: adjList.get(c)){
                 if(!visited[i]){
+                    if(i==d) return true;
                     visited[i] = true;
-                    if(bfs(adjList,i,d)) return true;
                     q.offer(i);
                 }
             }
