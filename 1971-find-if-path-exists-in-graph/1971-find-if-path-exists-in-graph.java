@@ -1,12 +1,18 @@
 class Solution {
     boolean[] visited;
-    public boolean dfs(int n,List<List<Integer>> adjList, int s, int d){
+    public boolean bfs(List<List<Integer>> adjList, int s, int d){
         if(s==d) return true;
         visited[s] = true;
-        List<Integer> neighbours = adjList.get(s);
-        for(int i: neighbours){
-            if(!visited[i]){
-                if(dfs(n,adjList,i,d)) return true;
+        Queue<Integer> q = new LinkedList<>();
+        q.offer(s);
+        while(!q.isEmpty()){
+            int c= q.poll();
+            for(int i: adjList.get(c)){
+                if(!visited[i]){
+                    visited[i] = true;
+                    if(bfs(adjList,i,d)) return true;
+                    q.offer(i);
+                }
             }
         }
         return false;
@@ -22,6 +28,6 @@ class Solution {
             adjList.get(u).add(v);
             adjList.get(v).add(u);
         } 
-        return dfs(n,adjList,source,destination);
+        return bfs(adjList,source,destination);
     }
 }
