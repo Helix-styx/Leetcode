@@ -372,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/Helix-styx/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Helix-styx/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Helix-styx/Leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 ## Binary Tree
 |  |
 | ------- |
@@ -546,5 +548,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/Helix-styx/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Helix-styx/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Helix-styx/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
