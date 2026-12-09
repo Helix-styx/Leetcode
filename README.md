@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Helix-styx/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Helix-styx/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0543-diameter-of-binary-tree](https://github.com/Helix-styx/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Helix-styx/Leetcode/tree/master/0690-employee-importance) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Helix-styx/Leetcode/tree/master/0938-range-sum-of-bst) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Helix-styx/Leetcode/tree/master/0133-clone-graph) |
 | [0322-coin-change](https://github.com/Helix-styx/Leetcode/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Helix-styx/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Helix-styx/Leetcode/tree/master/0690-employee-importance) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Helix-styx/Leetcode/tree/master/0994-rotting-oranges) |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Helix-styx/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Helix-styx/Leetcode/tree/master/0130-surrounded-regions) |
+| [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Quicksort
 |  |
@@ -549,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Helix-styx/Leetcode/tree/master/0133-clone-graph) |
+| [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Helix-styx/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Helix-styx/Leetcode/tree/master/1791-find-center-of-star-graph) |
