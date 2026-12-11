@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/Helix-styx/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Helix-styx/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/Helix-styx/Leetcode/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 ## Breadth-First Search
 |  |
@@ -561,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/Helix-styx/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Helix-styx/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/Helix-styx/Leetcode/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Helix-styx/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Coloring
