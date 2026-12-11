@@ -373,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Helix-styx/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Helix-styx/Leetcode/tree/master/0690-employee-importance) |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Helix-styx/Leetcode/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/Helix-styx/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/Helix-styx/Leetcode/tree/master/0690-employee-importance) |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Helix-styx/Leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Helix-styx/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Helix-styx/Leetcode/tree/master/0130-surrounded-regions) |
 | [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Quicksort
 |  |
@@ -553,10 +556,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/Helix-styx/Leetcode/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/Helix-styx/Leetcode/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Helix-styx/Leetcode/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Helix-styx/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Helix-styx/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Helix-styx/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3528-unit-conversion-i](https://github.com/Helix-styx/Leetcode/tree/master/3528-unit-conversion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Helix-styx/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Helix-styx/Leetcode/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
