@@ -6,7 +6,7 @@ class Solution {
         path[i] = true;
         for(int j : adjList.get(i)){
             if(visited[j] && path[j]) return false;
-            else if(!visited[j] && !path[j]) if(!dfs(j,adjList)) return false;;
+            else if(!visited[j]) if(!dfs(j,adjList)) return false;;
         }
         path[i] = false;
         return true;
@@ -22,7 +22,8 @@ class Solution {
             adjList.get(edge[1]).add(edge[0]);
 
         for(int i=0; i<numCourses; i++){
-            if(!dfs(i, adjList)) return false;
+            if(!visited[i])
+                if(!dfs(i, adjList)) return false;
         }
         return true;
     }
