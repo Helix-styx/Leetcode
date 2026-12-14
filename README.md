@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/Helix-styx/Leetcode/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/Helix-styx/Leetcode/tree/master/0827-making-a-large-island) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Helix-styx/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0853-car-fleet](https://github.com/Helix-styx/Leetcode/tree/master/0853-car-fleet) |
 | [0860-lemonade-change](https://github.com/Helix-styx/Leetcode/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Helix-styx/Leetcode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0994-rotting-oranges](https://github.com/Helix-styx/Leetcode/tree/master/0994-rotting-oranges) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Helix-styx/Leetcode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Helix-styx/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0761-special-binary-string](https://github.com/Helix-styx/Leetcode/tree/master/0761-special-binary-string) |
+| [0853-car-fleet](https://github.com/Helix-styx/Leetcode/tree/master/0853-car-fleet) |
 | [1054-distant-barcodes](https://github.com/Helix-styx/Leetcode/tree/master/1054-distant-barcodes) |
 ## Binary Search
 |  |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Helix-styx/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Helix-styx/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Helix-styx/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0853-car-fleet](https://github.com/Helix-styx/Leetcode/tree/master/0853-car-fleet) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Helix-styx/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Helix-styx/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Bracket Sequences
@@ -341,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Helix-styx/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Helix-styx/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0853-car-fleet](https://github.com/Helix-styx/Leetcode/tree/master/0853-car-fleet) |
 ## Newton's Method
 |  |
 | ------- |
